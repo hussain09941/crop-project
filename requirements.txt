@@ -1,0 +1,4 @@
+django
+gunicorn
+numpy
+scikit-learn

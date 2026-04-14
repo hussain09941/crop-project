@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop Recommendation</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #56ab2f, #a8e063);
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            width: 350px;
+            margin: auto;
+            border-radius: 15px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: green;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: darkgreen;
+        }
+
+        p {
+            margin-top: 15px;
+            font-size: 12px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>🌱 Crop Recommendation</h2>
+
+    <form method="POST" action="/predict/">
+        {% csrf_token %}
+        
+        <input name="N" placeholder="Nitrogen"><br>
+        <input name="P" placeholder="Phosphorus"><br>
+        <input name="K" placeholder="Potassium"><br>
+        <input name="temp" placeholder="Temperature"><br>
+        <input name="humidity" placeholder="Humidity"><br>
+        <input name="ph" placeholder="pH"><br>
+        <input name="rainfall" placeholder="Rainfall"><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <p>Developed by Jabir Hussain 📧 hussain.csd@gmail.com</p>
+</div>
+
+</body>
+</html>

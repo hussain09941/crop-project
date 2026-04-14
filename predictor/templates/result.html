@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop Result</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #d4fc79, #96e6a1);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        h2 {
+            font-size: 32px;
+            color: #2e7d32;
+            background: #ffffff;
+            display: inline-block;
+            padding: 20px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            background: #2e7d32;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background: #1b5e20;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+        <h2>🌾 Recommended Crop: {{ result }}</h2>
+        <br>
+        <a href="/">Try Again</a>
+    </div>
+
+</body>
+</html>
